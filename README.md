@@ -1,5 +1,9 @@
- <img width="544" height="356" alt="b6bfd8d2d5173d8dd0d4e0696375ffae" src="https://github.com/user-attachments/assets/178e478d-28b1-4b12-a339-70171436c26d" />                                                
-                                       
+ <img width="600" height="350" alt="unnamed" src="https://github.com/user-attachments/assets/6eefdc5d-8969-45a4-9a0d-39a6d69d165d" />  
+
+
+♡ ͜𓐇　c+h freely. [atabook](https://sisi.atabook.org/) ( ˘͈ ᵕ ˘͈♡)                                 
+
+                                    
 
 <!--
 **strawbyumeno/strawbyumeno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
