@@ -1,6 +1,6 @@
  <img width="400" height="200" alt="unnamed" src="https://github.com/user-attachments/assets/6eefdc5d-8969-45a4-9a0d-39a6d69d165d" />  
 
-♡ ͜𓐇 c+h freely   𝜗  [atabook](https://sisi.atabook.org) 𓈒　﹒⟡　[decorate my tree](https://decomytree.net/t/S4uJEv) ( ˘͈ ᵕ ˘͈♡) 
+ ♡    𓂃      [atabook](https://sisi.atabook.org) ⌇  [decorate my tree](https://decomytree.net/t/S4uJEv)  c+h freely   (˘͈ ᵕ ˘͈ ♡)
                     
 
                                     
