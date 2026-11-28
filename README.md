@@ -1,7 +1,11 @@
+<p align="center">
  <img width="400" height="200" alt="unnamed" src="https://github.com/user-attachments/assets/6eefdc5d-8969-45a4-9a0d-39a6d69d165d" />  
+</p> 
 
- ♡    𓂃       [atabook](https://sisi.atabook.org) ⸝⸝  [decorate my tree](https://decomytree.net/t/S4uJEv) ⌇ c+h freely   
-                    
+<div align="center">
+ ♡    𓂃  <a href="https://sisi.atabook.org">atabook</a> ⸝⸝  <a href="https://decomytree.net/t/S4uJEv">decorate my tree</a> ⌇ c+h freely 
+</div>
+                   
 
                                     
 
