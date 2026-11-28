@@ -1,6 +1,5 @@
-
-   <img width="544" height="356" alt="b6bfd8d2d5173d8dd0d4e0696375ffae" src="https://github.com/user-attachments/assets/178e478d-28b1-4b12-a339-70171436c26d" />
-
+ <img width="544" height="356" alt="b6bfd8d2d5173d8dd0d4e0696375ffae" src="https://github.com/user-attachments/assets/178e478d-28b1-4b12-a339-70171436c26d" />                                                
+                                       
 
 <!--
 **strawbyumeno/strawbyumeno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
