@@ -3,7 +3,7 @@
 </p> 
 
 <div align="center">
- ♡    𓂃  <a href="https://sisi.atabook.org">atabook</a> ⸝⸝  <a href="https://decomytree.net/t/S4uJEv">decorate my tree</a> ⌇ c+h freely 
+ ♡    𓂃  <a href="https://sisi.atabook.org">atabook</a>    ⌇ c+h freely    ⸝⸝
 </div>
                    
 
